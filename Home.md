@@ -1,1 +1,1 @@
-Welcome to the webstorm-settings wiki!
+Welcome to the webstorm-settings wiki
